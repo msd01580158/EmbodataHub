@@ -60,3 +60,4 @@ scripts/claude-code-setup/
 *.p12
 *.pfx
 *.bak*
+/.env
